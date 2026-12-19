@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://w1nterdec.github.io">
-    <img width="80%" src="./assets/gh-readme-header.svg" alt="Hello! I'm w1nter. I build local-first tools :)" />
+    <img width="80%" src="./assets/gh-readme-header.svg" alt="Hello! I'm w1nter. Building toward a local-first future :)" />
   </a>
 </p>
 
@@ -8,11 +8,11 @@ I'm a junior studying Information and Computing Science in Wuhan 🇨🇳
 
 **About me**
 
-- 🔭 Building local-first tools — [guimian](https://github.com/w1nterdec/guimian), [Lumen](https://github.com/w1nterdec/lumen), [FortressLife](https://github.com/w1nterdec/FortressLife)
+- 🔭 Building toward a local-first personal agent — one that runs my schedule, daily life, and entertainment, not just pushes information ([Lumen](https://github.com/w1nterdec/lumen) is where that line starts)
 
-- 🌱 Learning LLM engineering: fine-tuning, RAG, evaluation
+- 🌱 Growing a small local-first ecosystem — sleep ([guimian](https://github.com/w1nterdec/guimian)), habits ([FortressLife](https://github.com/w1nterdec/FortressLife)), nutrition, writing — toward a personal data loop that never leaves my devices
 
-- ❤️ If it can stay on the device, it doesn't go to the cloud
+- 🧭 Learning LLM engineering hands-on — fine-tuning, RAG, evaluation — on the way from experiments to agents that actually ship; decisions backed by evidence, not vibes
 
 - 💬 Ask me about anything [here](https://github.com/w1nterdec/w1nterdec/issues)
 
