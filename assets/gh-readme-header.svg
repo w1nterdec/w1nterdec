@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-label="Hello! I'm w1nter. I build local-first tools :)">
+  <defs>
+    <g id="flake" stroke="#8fc7e8" stroke-width="3" stroke-linecap="round">
+      <line x1="0" y1="-16" x2="0" y2="16"/>
+      <line x1="-14" y1="-8" x2="14" y2="8"/>
+      <line x1="-14" y1="8" x2="14" y2="-8"/>
+      <path d="M-6 -13 L0 -8 L6 -13" fill="none"/>
+      <path d="M-6 13 L0 8 L6 13" fill="none"/>
+    </g>
+  </defs>
+
+  <!-- snowflakes -->
+  <use href="#flake" transform="translate(105 62) scale(1.15)" opacity="0.9"/>
+  <use href="#flake" transform="translate(798 52) scale(0.85)" opacity="0.75"/>
+  <use href="#flake" transform="translate(742 168) scale(0.6)" opacity="0.55"/>
+  <use href="#flake" transform="translate(150 178) scale(0.55)" opacity="0.5"/>
+  <circle cx="205" cy="42" r="3.5" fill="#a5d6f2"/>
+  <circle cx="695" cy="38" r="3" fill="#a5d6f2"/>
+  <circle cx="828" cy="128" r="3.5" fill="#a5d6f2"/>
+  <circle cx="66" cy="138" r="3" fill="#a5d6f2"/>
+
+  <!-- headline -->
+  <text x="450" y="118" text-anchor="middle"
+        font-family="'Segoe Script','Brush Script MT','Snell Roundhand','Comic Sans MS',cursive"
+        font-size="82" font-weight="600" fill="#2f7fb8">Hello! I&#8217;m w1nter</text>
+
+  <!-- subtitle -->
+  <text x="450" y="185" text-anchor="middle"
+        font-family="'Segoe Script','Brush Script MT','Snell Roundhand','Comic Sans MS',cursive"
+        font-size="42" fill="#5b7a8c">I build local-first tools :)</text>
+
+  <!-- underline flourish -->
+  <path d="M300 212 Q450 226 600 210" fill="none" stroke="#a5d6f2" stroke-width="4" stroke-linecap="round"/>
+</svg>
