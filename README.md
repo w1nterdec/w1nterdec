@@ -21,16 +21,16 @@ I'm a junior studying Information and Computing Science in Wuhan 🇨🇳
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kotlin/kotlin.png" alt="kotlin"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="javascript"></code>
 
-| <img src="https://github-readme-stats.vercel.app/api?username=w1nterdec&show_icons=true&include_all_commits=true&title_color=2f7fb8&icon_color=5aa9d6&text_color=434d58&bg_color=ffffff&hide_border=true" alt="w1nter's github stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=w1nterdec&layout=compact&title_color=2f7fb8&icon_color=5aa9d6&text_color=434d58&bg_color=ffffff&hide_border=true" alt="Top languages" /> |
+| <img src="./assets/stats.svg" alt="w1nter's github stats" /> | <img src="./assets/top-langs.svg" alt="Top languages" /> |
 | --- | --- |
 
 #### Top Repositories
 
 <a href="https://github.com/w1nterdec/guimian">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=w1nterdec&repo=guimian&title_color=2f7fb8&icon_color=5aa9d6&text_color=434d58&bg_color=ffffff&hide_border=true" alt="guimian" />
+  <img src="./assets/pin-guimian.svg" alt="guimian" />
 </a>
 <a href="https://github.com/w1nterdec/lumen">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=w1nterdec&repo=lumen&title_color=2f7fb8&icon_color=5aa9d6&text_color=434d58&bg_color=ffffff&hide_border=true" alt="lumen" />
+  <img src="./assets/pin-lumen.svg" alt="lumen" />
 </a>
 
 <p align="right">
