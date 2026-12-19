@@ -21,7 +21,7 @@ I'm a junior studying Information and Computing Science in Wuhan 🇨🇳 — an
 <!-- Static snapshot as of 2026-12-19; the blog index is always current. -->
 
 - [Three lives of a small blog](https://w1nterdec.github.io/writing/blog-history/) — 2026-12-19
-- [I built myself a sleep coach](https://w1nterdec.github.io/writing/hello/) — 2026-12-18
+- [I built myself a sleep coach](https://w1nterdec.github.io/writing/guimian-sleep-coach/) — 2026-12-18
 - [hello, w1nter: a place for words to land](https://w1nterdec.github.io/writing/hello-w1nter/) — 2026-10-18
 
 All posts: [w1nterdec.github.io/writing](https://w1nterdec.github.io/writing/) · [RSS](https://w1nterdec.github.io/rss.xml)
