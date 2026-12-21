@@ -1,51 +1,32 @@
-<p align="center">
-  <a href="https://w1nterdec.github.io">
-    <img width="80%" src="./assets/gh-readme-header.svg" alt="Hello! I'm w1nter. Building toward a local-first personal agent :)" />
-  </a>
-</p>
+# zhixing
 
-I'm a junior studying Information and Computing Science in Wuhan 🇨🇳 — an indie developer building toward a **local-first personal agent**. The long-term record lives on my [blog](https://w1nterdec.github.io) ([start here](https://w1nterdec.github.io/start-here/)); the code lives here.
+As of December 2026, I am a third-year undergraduate studying Information and Computing Science in Wuhan, and an indie developer the rest of the time. I build small tools around problems I actually have — sleep, habits, and getting an agent to do useful work — and study LLM and deep-learning fundamentals alongside them. The outlook is a personal data loop: those pieces feeding an agent that acts on my schedule and tasks, not just pushes information at me, with the records kept under my own control. That loop is not integrated yet; the projects below are the separate pieces. I write about the work on my [blog](https://w1nterdec.github.io/); who I am and where each project stands are on the [About page](https://w1nterdec.github.io/about/).
 
-**About me**
+15 public repositories · 2 stars · 4 followers (as of 2026-12-21)
 
-- 🔭 Building toward a local-first personal agent — one that runs my schedule, daily life, and entertainment, not just pushes information ([Lumen](https://github.com/w1nterdec/lumen) is where that line starts)
+## Latest writing
 
-- 🌱 Growing a small local-first ecosystem — sleep ([guimian](https://github.com/w1nterdec/guimian)), habits ([FortressLife](https://github.com/w1nterdec/FortressLife)), nutrition, writing — toward a personal data loop that never leaves my devices
+<!-- Static snapshot as of 2026-12-21; the blog index is always current. -->
 
-- 🧭 Learning LLM engineering hands-on — fine-tuning, RAG, evaluation ([techrag-lab](https://github.com/w1nterdec/techrag-lab)) — on the way from experiments to agents that actually ship; decisions backed by evidence, not vibes
-
-- 💬 Ask me about anything [here](https://github.com/w1nterdec/w1nterdec/issues)
-
-#### Latest writing
-
-<!-- Static snapshot as of 2026-12-19; the blog index is always current. -->
-
-- [Three lives of a small blog](https://w1nterdec.github.io/writing/blog-history/) — 2026-12-19
+- [Local-first is a spectrum, not a switch](https://w1nterdec.github.io/writing/local-first-is-a-spectrum/) — 2026-12-21
+- [An agent that cannot send email](https://w1nterdec.github.io/writing/an-agent-that-cannot-send-email/) — 2026-12-21
+- [Criticism becomes constraint](https://w1nterdec.github.io/writing/criticism-becomes-constraint/) — 2026-12-21
+- [Five lives of a small blog](https://w1nterdec.github.io/writing/blog-history/) — 2026-12-19
 - [I built myself a sleep coach](https://w1nterdec.github.io/writing/guimian-sleep-coach/) — 2026-12-18
-- [hello, w1nter: a place for words to land](https://w1nterdec.github.io/writing/hello-w1nter/) — 2026-10-18
 
-All posts: [w1nterdec.github.io/writing](https://w1nterdec.github.io/writing/) · [RSS](https://w1nterdec.github.io/rss.xml)
+All posts: [w1nterdec.github.io](https://w1nterdec.github.io/) · [RSS](https://w1nterdec.github.io/rss.xml)
 
-#### Top Repositories
+## Projects
 
-<a href="https://github.com/w1nterdec/guimian">
-  <img src="./assets/pin-guimian.svg" alt="guimian" />
-</a>
-<a href="https://github.com/w1nterdec/lumen">
-  <img src="./assets/pin-lumen.svg" alt="lumen" />
-</a>
+Status as of December 2026:
 
-More: [FortressLife](https://github.com/w1nterdec/FortressLife) · [techrag-lab](https://github.com/w1nterdec/techrag-lab) · [ai-master-decision](https://github.com/w1nterdec/ai-master-decision) · [all projects, with status](https://w1nterdec.github.io/projects/)
+- [guimian](https://github.com/w1nterdec/guimian) — a CBT-I sleep coach; the diary stays on the phone with no account, and the one exit is a user-triggered AI review that sends a summary to a provider I choose. I use it for my own diary; the repository is at v3.0.2 including P1 fixes, and real-device notifications are not yet verified. [Write-up](https://w1nterdec.github.io/writing/guimian-sleep-coach/).
+- [lumen](https://github.com/w1nterdec/lumen) — a personal agent with draft-only mail and approval-gated actions; backend and frontend are built but not deployed. Records are designed for a server I control; inference is designed to go to OpenRouter. [Write-up](https://w1nterdec.github.io/writing/an-agent-that-cannot-send-email/).
+- [FortressLife](https://github.com/w1nterdec/FortressLife) — an offline habit builder: six body zones shown as six trees, no account and no network permission. Its backend is not connected to the app; sync and deployment are undecided.
+- [techrag-lab](https://github.com/w1nterdec/techrag-lab) — a study repository: PyTorch training, Hugging Face model evaluation, and LoRA/QLoRA fine-tuning experiments.
+- [skills](https://github.com/w1nterdec/skills) — five public agent-workflow skills distilled from real failures; whether they improve reliability is still being evaluated. [Write-up](https://w1nterdec.github.io/writing/criticism-becomes-constraint/).
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="python"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="typescript"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kotlin/kotlin.png" alt="kotlin"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="javascript"></code>
+## Contact
 
-| <img src="./assets/stats.svg" alt="w1nter's github stats" /> | <img src="./assets/top-langs.svg" alt="Top languages" /> |
-| --- | --- |
-
-<p align="right">
-  <a href="https://w1nterdec.github.io"><img width="20" src="./assets/blog.svg" alt="Blog" /></a>
-  <a href="mailto:zhixing0810cz@gmail.com"><img width="20" src="./assets/mail.svg" alt="Email" /></a>
-</p>
+- Blog: [w1nterdec.github.io](https://w1nterdec.github.io/) ([About](https://w1nterdec.github.io/about/))
+- Email: [zhixing0810cz@gmail.com](mailto:zhixing0810cz@gmail.com)
